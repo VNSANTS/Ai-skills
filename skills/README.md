@@ -47,3 +47,7 @@ Use a coluna de tarefa para escolher a primeira skill. Consulte a documentação
 - [OpenAI Skills](https://github.com/openai/skills) para encontrar skills no ecossistema Codex.
 - [Awesome Copilot](https://github.com/github/awesome-copilot) para descobrir recursos comunitários de desenvolvimento.
 - [Índice completo de projetos externos](../INDEX.md).
+
+## Workflow adaptativo NEXUS
+
+- [nexus-adaptive-workflow](nexus-adaptive-workflow/SKILL.md): combina engenharia, design, marketing, contexto e operações conforme a tarefa, com revisão e validação proporcionais.
