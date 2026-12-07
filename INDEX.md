@@ -308,3 +308,7 @@ Cada JSON registra o caminho canônico em `repo`, a categoria em `category` e o 
 6. Para novas inclusões, siga [repository-curation](skills/repository-curation/SKILL.md), execute `python scripts/validate_catalog.py` e atualize este índice.
 
 O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motion/README.md) e o [índice das 34 Skills autorais ou reconstruídas](skills/README.md).
+
+## Atualização temática — 06/12/2026
+
+[19 referências dos Reels](catalog/reels-2026-12-06.json): 18 com metadados confirmados pela API, VoiceStudio pendente de reconciliação. OpenHiggsfield tem identificação provável (há homônimos). O catálogo inclui projetos já existentes, portanto não representa 19 adições únicas. A contagem e o ranking acima são o retrato histórico de 25/11/2026. [Workflow adaptativo NEXUS](skills/nexus-adaptive-workflow/SKILL.md). Nenhuma instalação, auditoria integral ou cópia externa realizada.
