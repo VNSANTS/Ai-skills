@@ -307,8 +307,23 @@ Cada JSON registra o caminho canônico em `repo`, a categoria em `category` e o 
 5. Meça economia de tokens com cenários equivalentes; números de READMEs não são garantias.
 6. Para novas inclusões, siga [repository-curation](skills/repository-curation/SKILL.md), execute `python scripts/validate_catalog.py` e atualize este índice.
 
-O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motion/README.md) e o [índice das 34 Skills autorais ou reconstruídas](skills/README.md).
+O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motion/README.md) e o [índice das Skills autorais ou reconstruídas](skills/README.md).
 
 ## Atualização temática — 06/12/2026
 
-[19 referências dos Reels](catalog/reels-2026-12-06.json): 18 com metadados confirmados pela API, VoiceStudio pendente de reconciliação. OpenHiggsfield tem identificação provável (há homônimos). O catálogo inclui projetos já existentes, portanto não representa 19 adições únicas. A contagem e o ranking acima são o retrato histórico de 25/11/2026. [Workflow adaptativo NEXUS](skills/nexus-adaptive-workflow/SKILL.md). Nenhuma instalação, auditoria integral ou cópia externa realizada.
+[19 referências dos Reels](catalog/reels-2026-12-06.json): 11 novos projetos com metadados confirmados, 7 referências já catalogadas e 1 pendência (VoiceStudio). OpenHiggsfield tem identificação provável (há homônimos). Total atual: 158 registros confirmados, 4 pendentes e 15 catálogos JSON; 35 skills próprias. A contagem e o ranking acima são o retrato histórico de 25/11/2026. [Workflow adaptativo NEXUS](skills/nexus-adaptive-workflow/SKILL.md). Nenhuma instalação, auditoria integral ou cópia externa realizada.
+
+| Projeto | Situação |
+|---|---|
+| [wshobson/agents](https://github.com/wshobson/agents) | Metadados OK |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Metadados OK |
+| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | Metadados OK |
+| [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield) | Metadados OK |
+| `debpalash/VoiceStudio` | Identidade pendente (HTTP 404) |
+| [every-app/open-seo](https://github.com/every-app/open-seo) | Metadados OK |
+| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Metadados OK |
+| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | Metadados OK |
+| [opf/openproject](https://github.com/opf/openproject) | Metadados OK |
+| [calcom/cal.diy](https://github.com/calcom/cal.diy) | Metadados OK |
+| [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Metadados OK |
+| [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | Metadados OK |
