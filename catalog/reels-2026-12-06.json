@@ -183,7 +183,7 @@
       "category": "Áudio",
       "type": "application",
       "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "Voz, narração e dublagem local; conferir CPU/RAM/modelos e consentimento de voz.",
+      "description": "Voz, narração e dublagem local; conferir CPU/RAM/modelos e consentimento de voz. Página pública indexada, mas API retornou 404 inclusive por ID antigo; não instalar nem tratar como verificado.",
       "status": "unverified",
       "installed": false,
       "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}"
@@ -253,14 +253,20 @@
       "original_url": "https://github.com/opf/openproject"
     },
     {
-      "repo": "calcom/cal.com",
+      "repo": "calcom/cal.diy",
       "category": "Agenda",
       "type": "application",
-      "url": "https://github.com/calcom/cal.com",
+      "url": "https://github.com/calcom/cal.diy",
       "description": "Agendamento; verificar redirecionamento e versão self-hosted.",
-      "status": "unverified",
+      "status": "metadata-verified-only",
       "installed": false,
-      "error": "Error: metadata incompleto"
+      "repository_id": 350360184,
+      "name": "cal.diy",
+      "stars": 50637,
+      "license": "MIT",
+      "pushed_at": "2026-11-13T19:35:07Z",
+      "archived": false,
+      "original_url": "https://github.com/calcom/cal.com"
     },
     {
       "repo": "chatwoot/chatwoot",
