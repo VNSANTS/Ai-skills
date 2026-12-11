@@ -4,6 +4,21 @@
 
 **147 repositórios com metadados confirmados**, 3 caminhos antigos pendentes e **14 catálogos JSON**. Os quatro caminhos históricos confirmados permanecem como aliases dos repositórios atuais. Veja também [42 referências antigas](docs/HISTORICAL_RESOURCES.md), [pendências](docs/UNRESOLVED.md) e [política de adoção](docs/ADOPTION_POLICY.md).
 
+## Skills de design, simulação e QA — 11/12/2026
+
+Seis projetos identificados na captura de Instagram de joao.escala1p1. Quatro são novos; Unslop e Teardown já constavam na biblioteca. [Metadados e referências](catalog/reels-2026-12-11.json).
+
+| Projeto | Aplicação |
+|---|---|
+| [Unslop](https://github.com/heydamir/unslop) | Revisão de interfaces genéricas; prioridade para NexFor Neo e apps Nexus. |
+| [Teardown](https://github.com/elvarofficial/teardown) | Simuladores interativos de mecanismos e explicações em 3D. |
+| [Blueprint](https://github.com/Nyxera0x/blueprint) | Modelagem procedural a partir de plantas e referências; renderização pode superar o hardware local. |
+| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | QA exploratório de apps em emuladores; exige verificar assinatura/API e cotas antes de executar. |
+| [Cutaway](https://github.com/Nyxera0x/cutaway) | Reconstrução visual de objetos e animações de desmontagem. |
+| [Guizang Game Skill](https://github.com/op7418/guizang-game-skill) | Jogos 3D de navegador; revisar AGPL-3.0 e custo de assets. |
+
+Metadados e READMEs consultados. Não instalados, não testados, sem espelhamento. Aplicar a política de adoção antes de executar.
+
 ## Produtividade de desenvolvimento
 
 Seleção de 25/11/2026 para diminuir o trabalho repetitivo na busca, revisão, validação e preparação de contexto. Critérios: utilidade frequente, sobreposição com ferramentas já catalogadas, manutenção visível e possibilidade de uso sem contratar um plano adicional. [Metadados JSON](catalog/developer-productivity.json).
