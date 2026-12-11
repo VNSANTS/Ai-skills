@@ -1,0 +1,96 @@
+{
+  "snapshot": "2026-12-11",
+  "note": "Descoberta em captura de Instagram de joao.escala1p1 fornecida pelo usuário. Metadados GitHub e README consultados; sem importação, instalação, teste ou aprovação de licença.",
+  "items": [
+    {
+      "repo": "Nyxera0x/blueprint",
+      "repository_id": 1470129025,
+      "name": "blueprint",
+      "category": "3D / Arquitetura",
+      "type": "skill",
+      "url": "https://github.com/Nyxera0x/blueprint",
+      "stars": 474,
+      "license": "MIT",
+      "pushed_at": "2026-11-24T12:23:57Z",
+      "archived": false,
+      "description": "Modelagem procedural de casas a partir de plantas e referências; Blender 4.2+, Python e FFmpeg. Render pesado; não presumir GPU suficiente.",
+      "status": "metadata-verified-only",
+      "installed": false,
+      "skill_path": "SKILL.md",
+      "original_url": "https://github.com/Nyxera0x/blueprint"
+    },
+    {
+      "repo": "pierridotite/mobile-agent-testers",
+      "repository_id": 1460452633,
+      "name": "mobile-agent-testers",
+      "category": "QA mobile",
+      "type": "skill",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "stars": 4308,
+      "license": "MIT",
+      "pushed_at": "2026-12-11T03:04:06Z",
+      "archived": false,
+      "description": "Testes exploratórios paralelos em emuladores/simuladores. README exige assinatura Claude ou API; cotas e custos precisam de revisão. Não iniciar 20 agentes automaticamente.",
+      "status": "metadata-verified-only",
+      "installed": false,
+      "skill_path": "skills/mobile-agent-testers/SKILL.md",
+      "original_url": "https://github.com/pierridotite/mobile-agent-testers"
+    },
+    {
+      "repo": "Nyxera0x/cutaway",
+      "repository_id": 1448083694,
+      "name": "cutaway",
+      "category": "3D / Animação",
+      "type": "skill",
+      "url": "https://github.com/Nyxera0x/cutaway",
+      "stars": 624,
+      "license": "MIT",
+      "pushed_at": "2026-11-06T09:57:13Z",
+      "archived": false,
+      "description": "Reconstrução procedural de objetos a partir de imagens, vistas explodidas e vídeos. Node 20+, Playwright, FFmpeg e Python para áudio.",
+      "status": "metadata-verified-only",
+      "installed": false,
+      "skill_path": "SKILL.md",
+      "original_url": "https://github.com/Nyxera0x/cutaway"
+    },
+    {
+      "repo": "op7418/guizang-game-skill",
+      "repository_id": 1454221776,
+      "name": "guizang-game-skill",
+      "category": "Jogos 3D",
+      "type": "skill",
+      "url": "https://github.com/op7418/guizang-game-skill",
+      "stars": 578,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-11-11T18:22:31Z",
+      "archived": false,
+      "description": "Fluxo para jogos de ação 3D em navegador usando Three.js; Node 18+, revisão de custos de geração de assets e obrigações AGPL antes de integrar.",
+      "status": "metadata-verified-only",
+      "installed": false,
+      "skill_path": "SKILL.md",
+      "original_url": "https://github.com/op7418/guizang-game-skill"
+    }
+  ],
+  "references_already_cataloged": [
+    {
+      "repo": "heydamir/unslop",
+      "repository_id": 1438623288,
+      "catalog": "catalog/skills-extra.json",
+      "snapshot": "2026-12-11",
+      "stars": 28801,
+      "license": "CC-BY-4.0",
+      "pushed_at": "2026-12-10T23:46:25Z",
+      "skill_path": "skills/unslop/SKILL.md"
+    },
+    {
+      "repo": "elvarofficial/teardown",
+      "repository_id": 1439522537,
+      "catalog": "catalog/instagram-skills.json",
+      "snapshot": "2026-12-11",
+      "stars": 4979,
+      "license": "MIT",
+      "pushed_at": "2026-11-25T11:39:22Z",
+      "skill_path": "SKILL.md"
+    }
+  ]
+}
