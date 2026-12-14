@@ -59,3 +59,11 @@ Use a coluna de tarefa para escolher as skills seguintes. Consulte a documentaç
 ## Workflow adaptativo NEXUS
 
 - [nexus-adaptive-workflow](nexus-adaptive-workflow/SKILL.md): combina engenharia, design, marketing, contexto e operações conforme a tarefa, com revisão e validação proporcionais.
+
+## Fluxos especializados — 14/12/2026
+
+- [spec-driven-development](spec-driven-development/SKILL.md) — Define requirements and acceptance criteria before implementing complex software changes; use with nexus-superpowers for spec-driven development.
+- [agent-harness-evaluation](agent-harness-evaluation/SKILL.md) — Compare agent prompts, skill selection, memory and tooling configurations using controlled repeatable evaluation before adopting improvements.
+- [web-launch-audit](web-launch-audit/SKILL.md) — Audit a website or PWA before launch for functionality, mobile UX, accessibility, SEO, performance, privacy and security; fix authorized issues and retest.
+- [visual-interface-production](visual-interface-production/SKILL.md) — Design and refine distinctive accessible interfaces using design systems, component libraries and restrained motion, with visual review and platform checks.
+- [creative-media-pipeline](creative-media-pipeline/SKILL.md) — Plan and verify low-cost motion graphics, short videos, audio and 3D assets using authorized source media and hardware-aware tool selection.

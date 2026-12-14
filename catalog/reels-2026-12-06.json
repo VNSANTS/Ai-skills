@@ -67,17 +67,6 @@
       "original_url": "https://github.com/wide-trace/open-higgsfield"
     },
     {
-      "repo": "debpalash/VoiceStudio",
-      "category": "Áudio",
-      "type": "application",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "Voz, narração e dublagem local; conferir CPU/RAM/modelos e consentimento de voz. Página pública indexada, mas API retornou 404 inclusive por ID antigo; não instalar nem tratar como verificado.",
-      "status": "unverified",
-      "installed": false,
-      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
-      "reason": "GitHub API retornou HTTP 404 para o caminho e ID antigo; identidade do projeto do Reel não confirmada."
-    },
-    {
       "repo": "every-app/open-seo",
       "repository_id": 1168753718,
       "name": "open-seo",

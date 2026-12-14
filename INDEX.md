@@ -338,7 +338,7 @@ O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motio
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Metadados OK |
 | [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | Metadados OK |
 | [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield) | Metadados OK |
-| `debpalash/VoiceStudio` | Identidade pendente (HTTP 404) |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Identidade confirmada em 14/12/2026 |
 | [every-app/open-seo](https://github.com/every-app/open-seo) | Metadados OK |
 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Metadados OK |
 | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | Metadados OK |
@@ -346,3 +346,36 @@ O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motio
 | [calcom/cal.diy](https://github.com/calcom/cal.diy) | Metadados OK |
 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Metadados OK |
 | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | Metadados OK |
+
+
+## Recursos dos prints de 14/12/2026
+
+[Metadados atualizados](catalog/reels-2026-12-14.json): 22 entradas novas e VoiceStudio resolvido. A contagem histórica acima não é total atualizado. Reutilizados sem duplicação: [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app), [heydamir/unslop](https://github.com/heydamir/unslop), [elvarofficial/teardown](https://github.com/elvarofficial/teardown), [Nyxera0x/blueprint](https://github.com/Nyxera0x/blueprint), [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers), [Nyxera0x/cutaway](https://github.com/Nyxera0x/cutaway), [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill).
+
+| Projeto | Área | Finalidade |
+|---|---|---|
+| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | Jogos e 3D | Física e colisões C++ |
+| [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | Jogos e 3D | Terrenos Godot 4 |
+| [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | Jogos e 3D | Partículas e efeitos visuais |
+| [github/spec-kit](https://github.com/github/spec-kit) | Engenharia | Desenvolvimento guiado por especificação |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | Vídeo e áudio | Motion graphics editáveis |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Vídeo e áudio | Produção audiovisual em código; licença precisa de revisão |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | Jogos e 3D | Coleção de skills Blender via MCP |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Vídeo e áudio | Efeitos sonoros sintetizados em CPU |
+| [google-research/harness2](https://github.com/google-research/harness2) | Agentes | Experimentos controlados com configurações de agentes |
+| [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Design | Reconstrução de imagens como SVG; requisitos de hardware a validar |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Vídeo e áudio | Aquisição de mídia autorizada |
+| [qybaihe/bla](https://github.com/qybaihe/bla) | Segurança | Defesa contra engenharia reversa por agentes; não é garantia de proteção |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Design | Direção visual anti-genérica |
+| [meta/astryx](https://github.com/meta/astryx) | Design | Design system personalizável |
+| [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | Design | Ilustrações isométricas responsivas ao cursor |
+| [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | Design | Busca e geração de componentes; cotas e API a verificar |
+| [expo/expo](https://github.com/expo/expo) | Design | Pacote expo-glass-effect; efeito nativo depende da plataforma |
+| [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | Design | Plataforma de componentes React |
+| [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) | Design | Componentes animados de interface |
+| [21st-dev/skill](https://github.com/21st-dev/skill) | Design | Descoberta de componentes React/shadcn |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Carreira | Busca e organização de candidaturas; revisão humana |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Vídeo e áudio | Cortes automáticos; candidato identificado em guia correspondente ao print |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Vídeo e áudio | TTS, dublagem e clonagem de voz autorizada; hardware e licenças de modelos a validar |
+
+Cápsula Motion: [produto comercial](https://levilab.site/motion), não importado por orçamento e direitos. Os dois checklists de site foram consolidados em [web-launch-audit](skills/web-launch-audit/SKILL.md).
