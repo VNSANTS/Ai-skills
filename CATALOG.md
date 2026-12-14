@@ -2,6 +2,9 @@
 
 Este arquivo é a **ponte entre seus pedidos anteriores e as fichas verificadas**. O catálogo principal com estrelas, links e tipos é [INDEX.md](INDEX.md).
 
+## Prioridade 1 — descoberta de skills
+- [Find Skills — versão Nexus](skills/find-skills/SKILL.md): triagem inicial em toda tarefa; fonte de inspiração [Vercel Labs Skills](https://github.com/vercel-labs/skills), metadados de 14/12/2026 em [catálogo](catalog/find-skills-2026-12-14.json). CLI não instalado nem testado.
+
 ## Eficiência de tokens e contexto
 - RTK (CLI de compactação); Headroom (compressão/MCP); ECC (hooks/Skills/memória); Serena (busca semântica); Ponytail (implementação enxuta).
 - Skills autorais: [token-efficiency](skills/token-efficiency/SKILL.md) e [token-lean-workflow](skills/token-lean-workflow/SKILL.md).

@@ -2,6 +2,7 @@
 
 You are working in a **catalog**, not an environment authorized for automatic installation.
 
+0. **Priority 1 — always start with [find-skills](skills/find-skills/SKILL.md).** Perform a brief capability triage on every task; consult the local index first and discover external skills only if useful. For simple tasks, avoid unnecessary searches and proceed directly. Never automatically install external code.
 1. Use skills/README.md to find first-party skills by task. For external tools, use INDEX.md and the relevant catalog/*.json.
 2. Use only the relevant SKILL.md on demand; avoid loading unrelated Skills.
 3. For every new GitHub entry, confirm canonical owner/repository using official GitHub metadata and record the stable repository ID, dated star snapshot, license metadata, last push and original URL. Stars do not imply safety.

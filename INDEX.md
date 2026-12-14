@@ -4,6 +4,10 @@
 
 **147 repositórios com metadados confirmados**, 3 caminhos antigos pendentes e **14 catálogos JSON**. Os quatro caminhos históricos confirmados permanecem como aliases dos repositórios atuais. Veja também [42 referências antigas](docs/HISTORICAL_RESOURCES.md), [pendências](docs/UNRESOLVED.md) e [política de adoção](docs/ADOPTION_POLICY.md).
 
+## Prioridade 1 — descoberta de skills — 14/12/2026
+
+[vercel-labs/skills](https://github.com/vercel-labs/skills) — 43.628 estrelas, licença MIT informada pela API, gerenciador e descoberta de skills. [Metadados JSON](catalog/find-skills-2026-12-14.json). [Meta-skill própria Nexus](skills/find-skills/SKILL.md). Fonte original consultada; CLI não instalado nem testado.
+
 ## Skills de design, simulação e QA — 11/12/2026
 
 Seis projetos identificados na captura de Instagram de joao.escala1p1. Quatro são novos; Unslop e Teardown já constavam na biblioteca. [Metadados e referências](catalog/reels-2026-12-11.json).

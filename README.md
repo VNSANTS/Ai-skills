@@ -8,6 +8,8 @@ Em 25/11/2026, a biblioteca reúne **34 skills próprias** e **147 repositórios
 
 ## Comece por aqui
 
+**Prioridade 1 — [Find Skills](skills/find-skills/SKILL.md):** meta-skill de entrada para todas as tarefas. Seleciona competências locais e, se houver lacunas relevantes, pesquisa o ecossistema [skills.sh](https://skills.sh/), sem instalação automática.
+
 | Quero… | Onde encontrar |
 |---|---|
 | Descobrir projetos por estrelas e categoria | [INDEX.md](INDEX.md) |
@@ -29,7 +31,7 @@ Em 25/11/2026, a biblioteca reúne **34 skills próprias** e **147 repositórios
 
 ## Execute uma tarefa de ponta a ponta
 
-Comece pela [task-orchestration](skills/task-orchestration/SKILL.md). Dê a tarefa e diga como reconhecer o resultado. A skill consulta o projeto, esclarece as decisões que faltam, escolhe os recursos disponíveis para cada etapa, executa e confere a entrega. Pode trabalhar sozinha ou chamar as auxiliares [task-clarification](skills/task-clarification/SKILL.md) e [model-agent-routing](skills/model-agent-routing/SKILL.md).
+Comece pela [find-skills](skills/find-skills/SKILL.md) e, para tarefas complexas, siga com [task-orchestration](skills/task-orchestration/SKILL.md). Dê a tarefa e diga como reconhecer o resultado. A skill consulta o projeto, esclarece as decisões que faltam, escolhe os recursos disponíveis para cada etapa, executa e confere a entrega. Pode trabalhar sozinha ou chamar as auxiliares [task-clarification](skills/task-clarification/SKILL.md) e [model-agent-routing](skills/model-agent-routing/SKILL.md).
 
 > Use a task-orchestration para transformar os CSVs de inscrições deste projeto em um resumo para a coordenação. Entregue a contagem por oficina, identifique divergências e confira os totais com os arquivos de origem.
 

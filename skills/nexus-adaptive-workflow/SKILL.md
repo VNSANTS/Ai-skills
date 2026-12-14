@@ -8,6 +8,7 @@ description: Selecionar e combinar métodos de engenharia, design, documentaçã
 Skill própria inspirada nas finalidades dos 19 recursos do [catálogo de 06/12/2026](../../catalog/reels-2026-12-06.json). Não é cópia dos projetos, nem instala dependências. Compatibilidade de execução ainda não testada.
 
 ## Fluxo
+0. Inicie pela [find-skills](../find-skills/SKILL.md) para selecionar competências; reaproveite a triagem já feita na mesma tarefa.
 1. Identifique resultado, restrições, estado atual e critérios de aceite. Em tarefa simples, responda diretamente.
 2. Consulte as skills próprias relevantes e documentação primária por versão. Não invente APIs, comandos, resultados ou acesso.
 3. Divida tarefas complexas em etapas pequenas, com dependências, responsável e critérios de aceite. Prefira alterações reversíveis e escopo mínimo.

@@ -1,6 +1,10 @@
 # Skills próprias por tarefa
 
-Use a coluna de tarefa para escolher a primeira skill. Consulte a documentação do agente que vai carregá-la.
+## Prioridade 1 — meta-skill obrigatória
+
+**[find-skills](find-skills/SKILL.md)** — primeira triagem em todas as tarefas, antes de escolher skills especializadas. Prefere recursos locais; pesquisa o ecossistema externo quando houver lacuna útil. Pedidos simples não precisam de pesquisa externa.
+
+Use a coluna de tarefa para escolher as skills seguintes. Consulte a documentação do agente que vai carregá-las.
 
 | Área | Skill | Tarefa |
 |---|---|---|

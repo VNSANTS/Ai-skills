@@ -7,6 +7,10 @@ description: Turn a user task into a verified result by clarifying scope, inspec
 
 Execute o trabalho até a entrega verificada. Encerre no plano quando o usuário pedir apenas planejamento. Para uma tarefa simples, faça a leitura necessária, execute e confira diretamente.
 
+## 0. Triagem de competências
+
+Aplique [find-skills](../find-skills/SKILL.md) primeiro, se disponível; reaproveite a triagem anterior da mesma tarefa. Se indisponível, escolha recursos relevantes com os meios existentes e declare a limitação.
+
 ## 1. Feche o escopo
 
 Leia o pedido, as regras aplicáveis, os arquivos de entrada e o trabalho em curso. Defina destinatário, entregas, destinos, critérios de aceite e limites de autorização. Se uma ambiguidade material persistir, mostre as consequências, pergunte pela decisão que falta e avance no que independe dela. Incorpore correções sem repetir etapas ainda válidas.
