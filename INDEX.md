@@ -381,3 +381,26 @@ O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motio
 Cápsula Motion: [produto comercial](https://levilab.site/motion), não importado por orçamento e direitos. Os dois checklists de site foram consolidados em [web-launch-audit](skills/web-launch-audit/SKILL.md).
 
 Nexus Superpowers: [fluxo próprio](skills/nexus-superpowers/SKILL.md), [ficha canônica](catalog/skills-core.json). A consulta de 14/12/2026 encontrou 337.723 estrelas; o ranking histórico permanece como retrato da data original.
+
+
+## Segundo lote Instagram Dev — 14/12/2026
+
+[15 novas fichas](catalog/reels-2026-12-14-b.json).
+
+- [compozy/compozy](https://github.com/compozy/compozy) — Agentes.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Pesquisa.
+- [juliangarnier/anime](https://github.com/juliangarnier/anime) — Design.
+- [motiondivision/motion](https://github.com/motiondivision/motion) — Design.
+- [kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui) — Design.
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) — Agentes.
+- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) — Recursos.
+- [api-evangelist/public-apis](https://github.com/api-evangelist/public-apis) — Recursos.
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) — Recursos.
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) — Recursos.
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Pesquisa.
+- [ollama/ollama](https://github.com/ollama/ollama) — Agentes.
+- [langflow-ai/langflow](https://github.com/langflow-ai/langflow) — Agentes.
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) — Design.
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — Agentes.
+
+Já catalogados: Claude SEO, Strix, Awesome MCP Servers, OpenHands. Referências web: [Haikei](https://haikei.app/), [Spline](https://spline.design/), [Manus](https://manus.im/) (serviços externos; termos e custos a verificar). Try-On Virtual + Estúdio de Produtos de IA não tem identificador inequívoco no print; não atribuir repo. Artigo sobre identificação via áudio é referência de risco de privacidade, não técnica a implementar.

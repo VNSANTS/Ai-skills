@@ -37,3 +37,7 @@ Este arquivo é a **ponte entre seus pedidos anteriores e as fichas verificadas*
 ## Novos recursos de 14/12/2026
 
 [Lista de 23 fichas atualizadas](catalog/reels-2026-12-14.json) e [índice](INDEX.md). Novos fluxos próprios: [spec-driven-development](skills/spec-driven-development/SKILL.md), [agent-harness-evaluation](skills/agent-harness-evaluation/SKILL.md), [web-launch-audit](skills/web-launch-audit/SKILL.md), [visual-interface-production](skills/visual-interface-production/SKILL.md), [creative-media-pipeline](skills/creative-media-pipeline/SKILL.md). Nenhuma instalação externa. Cápsula Motion permanece apenas referência comercial.
+
+## Segundo lote da pasta Instagram Dev
+
+[15 fichas novas](catalog/reels-2026-12-14-b.json). Fluxos próprios: [secure-software-audit](skills/secure-software-audit/SKILL.md) e [free-resource-discovery](skills/free-resource-discovery/SKILL.md); auditoria de sites e design ampliados. Serviços comerciais e referências ambíguas não instalados.

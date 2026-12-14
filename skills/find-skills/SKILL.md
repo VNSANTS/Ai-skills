@@ -20,3 +20,5 @@ Versão autoral inspirada na [Find Skills da Vercel Labs](https://github.com/ver
 ## Critério de sucesso
 
 A competência escolhida melhora a tarefa concreta, a entrega foi conferida proporcionalmente e nenhuma instalação ou alteração de permissões ocorreu sem revisão e autorização. Em tarefas simples, a triagem não exige relato separado.
+
+Quando a lacuna envolver APIs, ferramentas ou infraestrutura gratuita, consulte [free-resource-discovery](../free-resource-discovery/SKILL.md) sem repetir a triagem. Para alterações de segurança relevantes, selecione [secure-software-audit](../secure-software-audit/SKILL.md).

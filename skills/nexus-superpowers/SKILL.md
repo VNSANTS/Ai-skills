@@ -28,3 +28,5 @@ O catálogo local e esta metodologia não exigem instalar Superpowers. Hooks, sc
 ## Critérios de aceite do fluxo
 
 Escopo e plano proporcionais; evidências de teste ou limitação declarada; causa de falhas investigada; revisão dos requisitos e qualidade; entrega sem alegações de sucesso não verificadas.
+
+Para autenticação, dados sensíveis, isolamento, migrações ou publicação, inclua os controles pertinentes de [secure-software-audit](../secure-software-audit/SKILL.md) no plano e na verificação.

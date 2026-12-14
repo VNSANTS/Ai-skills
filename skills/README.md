@@ -67,3 +67,8 @@ Use a coluna de tarefa para escolher as skills seguintes. Consulte a documentaç
 - [web-launch-audit](web-launch-audit/SKILL.md) — Audit a website or PWA before launch for functionality, mobile UX, accessibility, SEO, performance, privacy and security; fix authorized issues and retest.
 - [visual-interface-production](visual-interface-production/SKILL.md) — Design and refine distinctive accessible interfaces using design systems, component libraries and restrained motion, with visual review and platform checks.
 - [creative-media-pipeline](creative-media-pipeline/SKILL.md) — Plan and verify low-cost motion graphics, short videos, audio and 3D assets using authorized source media and hardware-aware tool selection.
+
+## Segurança e descoberta de recursos
+
+- [secure-software-audit](secure-software-audit/SKILL.md) — controles de segurança, privacidade e recuperação.
+- [free-resource-discovery](free-resource-discovery/SKILL.md) — APIs, ferramentas e infraestrutura com custo controlado.

@@ -9,3 +9,7 @@ description: Design and refine distinctive accessible interfaces using design sy
 3. Use [Hairline](https://github.com/lucasmarkes/hairline) ou [Motion Primitives](https://github.com/ibelick/motion-primitives) apenas quando a animação melhorar compreensão. Preserve reduced motion, desempenho e interação por toque/teclado. [Expo GlassEffect](https://docs.expo.dev/versions/latest/sdk/glass-effect/) não é solução universal para Android ou PWA.
 4. Revise a interface com critérios autorais de consistência, legibilidade, contraste, especificidade da marca e estados completos, inspirado em [Unslop](https://github.com/heydamir/unslop). Teste resoluções e acessibilidade.
 5. Não instale MCP, bibliotecas ou recursos pagos automaticamente; registre evidências visuais e mudanças aprovadas.
+
+## Recursos visuais adicionais
+
+[Haikei](https://haikei.app/) para SVG/PNG; [Anime.js](https://github.com/juliangarnier/anime), [Motion](https://github.com/motiondivision/motion) e [Kokonut UI](https://github.com/kokonut-labs/kokonutui) para interfaces compatíveis. [Open Design](https://github.com/nexu-io/open-design) para fluxos de design; [Spline](https://spline.design/) para 3D, sujeito a plano e desempenho. Evite bibliotecas redundantes; valide custo, licença, acessibilidade e compatibilidade.
