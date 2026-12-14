@@ -379,3 +379,5 @@ O catálogo também reúne a [ficha da galeria Prompt Motion](tools/prompt-motio
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Vídeo e áudio | TTS, dublagem e clonagem de voz autorizada; hardware e licenças de modelos a validar |
 
 Cápsula Motion: [produto comercial](https://levilab.site/motion), não importado por orçamento e direitos. Os dois checklists de site foram consolidados em [web-launch-audit](skills/web-launch-audit/SKILL.md).
+
+Nexus Superpowers: [fluxo próprio](skills/nexus-superpowers/SKILL.md), [ficha canônica](catalog/skills-core.json). A consulta de 14/12/2026 encontrou 337.723 estrelas; o ranking histórico permanece como retrato da data original.

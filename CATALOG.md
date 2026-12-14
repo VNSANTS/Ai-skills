@@ -6,7 +6,7 @@ Este arquivo é a **ponte entre seus pedidos anteriores e as fichas verificadas*
 - [Find Skills — versão Nexus](skills/find-skills/SKILL.md): triagem inicial em toda tarefa; fonte de inspiração [Vercel Labs Skills](https://github.com/vercel-labs/skills), metadados de 14/12/2026 em [catálogo](catalog/find-skills-2026-12-14.json). CLI não instalado nem testado.
 
 ## Prioridade 2 — engenharia
-- [Nexus Superpowers](skills/nexus-superpowers/SKILL.md): adaptação autoral do fluxo [obra/superpowers](https://github.com/obra/superpowers); [metadados de 14/12/2026](catalog/superpowers-2026-12-14.json). Plugin externo não instalado nem testado.
+- [Nexus Superpowers](skills/nexus-superpowers/SKILL.md): adaptação autoral do fluxo [obra/superpowers](https://github.com/obra/superpowers); [metadados de 14/12/2026](catalog/skills-core.json). Plugin externo não instalado nem testado.
 
 ## Eficiência de tokens e contexto
 - RTK (CLI de compactação); Headroom (compressão/MCP); ECC (hooks/Skills/memória); Serena (busca semântica); Ponytail (implementação enxuta).
