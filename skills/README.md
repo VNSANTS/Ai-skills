@@ -4,6 +4,10 @@
 
 **[find-skills](find-skills/SKILL.md)** — primeira triagem em todas as tarefas, antes de escolher skills especializadas. Prefere recursos locais; pesquisa o ecossistema externo quando houver lacuna útil. Pedidos simples não precisam de pesquisa externa.
 
+## Prioridade 2 — engenharia
+
+**[nexus-superpowers](nexus-superpowers/SKILL.md)** — fluxo de engenharia após Find Skills: desenho, plano, testes primeiro quando viáveis, depuração causal, revisão e entrega verificada.
+
 Use a coluna de tarefa para escolher as skills seguintes. Consulte a documentação do agente que vai carregá-las.
 
 | Área | Skill | Tarefa |
