@@ -7,7 +7,16 @@ description: Coordene análises de gestão pessoal ou empresarial com mapas de t
 
 Defina o objetivo, o projeto autorizado, a data de corte e a decisão em jogo. Separe pessoa física, empresa e simulações. Para uma consulta simples, use apenas a ferramenta necessária.
 
+Para trabalhar com o histórico no GitHub, abra primeiro [memória do projeto](project-memory/SKILL.md). Use o conector remoto disponível no chat. O celular só precisa ser o cliente. Não exija execução no aparelho.
+
+Se já abriu a memória nesta rodada, reutilize a referência sem reiniciar o fluxo. Consulte os [casos de teste](CASOS.md) para validar o pacote.
+
 ## Guia de seleção
+
+- Duas bases ou fechamento do período → [fechamento financeiro](financial-close/SKILL.md).
+- Procedimento recorrente que falta no índice → [criar uma skill](skill-design/SKILL.md).
+- Decisão com riscos ou premissas divergentes → [revisão por especialistas](specialist-review/SKILL.md).
+- Relatório com valores ou percentuais → [auditoria numérica](numeric-audit/SKILL.md).
 
 - Solicitação com várias entregas ou dependências → [mapear o pedido](prompt-mapper/SKILL.md).
 - Várias fontes, guias ou normas → [localizar evidências](knowledge-map/SKILL.md).
@@ -17,6 +26,6 @@ Defina o objetivo, o projeto autorizado, a data de corte e a decisão em jogo. S
 - Pareceres conflitantes → [revisar evidências](evidence-review/SKILL.md).
 - Resultado observado ou erro recorrente → [avaliar melhorias](skill-evaluation/SKILL.md).
 
-Leia somente os módulos pertinentes. Se um recurso estiver indisponível, identifique a limitação e execute localmente o que puder. Não simule acesso, delegação ou persistência.
+Leia somente os módulos pertinentes. Se um recurso estiver indisponível, identifique a limitação e siga no chat apenas com as etapas possíveis. Não simule acesso, delegação ou persistência.
 
 Entregue conclusão, dados e datas, premissas, fontes, incertezas e próxima ação. Não execute pagamentos nem altere registros sem autorização. Mantenha dados privados fora do catálogo e envie a provedores apenas dados permitidos e necessários.

@@ -75,4 +75,4 @@ Use a coluna de tarefa para escolher as skills seguintes. Consulte a documentaç
 
 ## Gestão pessoal e empresarial
 
-- [nexus-gestao](nexus-gestao/SKILL.md) — guia e sete módulos reutilizáveis para mapear pedidos, consultar fontes, distribuir tarefas, conciliar extratos, comparar decisões, revisar evidências e avaliar skills. Copie a pasta inteira para preservar os links internos. Atualização manual.
+- [nexus-gestao](nexus-gestao/SKILL.md) — guia e doze módulos reutilizáveis para mapear pedidos, consultar fontes, distribuir tarefas, conciliar extratos, comparar decisões, revisar evidências e avaliar skills. Inclui memória por projeto, fechamento, criação de skills, revisão por especialistas e auditoria numérica. Copie a pasta inteira para preservar os links internos. Atualização manual.
