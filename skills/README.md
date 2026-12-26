@@ -72,3 +72,7 @@ Use a coluna de tarefa para escolher as skills seguintes. Consulte a documentaç
 
 - [secure-software-audit](secure-software-audit/SKILL.md) — controles de segurança, privacidade e recuperação.
 - [free-resource-discovery](free-resource-discovery/SKILL.md) — APIs, ferramentas e infraestrutura com custo controlado.
+
+## Gestão pessoal e empresarial
+
+- [nexus-gestao](nexus-gestao/SKILL.md) — guia e sete módulos reutilizáveis para mapear pedidos, consultar fontes, distribuir tarefas, conciliar extratos, comparar decisões, revisar evidências e avaliar skills. Copie a pasta inteira para preservar os links internos. Atualização manual.
