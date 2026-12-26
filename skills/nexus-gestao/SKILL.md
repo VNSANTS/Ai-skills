@@ -29,3 +29,12 @@ Se já abriu a memória nesta rodada, reutilize a referência sem reiniciar o fl
 Leia somente os módulos pertinentes. Se um recurso estiver indisponível, identifique a limitação e siga no chat apenas com as etapas possíveis. Não simule acesso, delegação ou persistência.
 
 Entregue conclusão, dados e datas, premissas, fontes, incertezas e próxima ação. Não execute pagamentos nem altere registros sem autorização. Mantenha dados privados fora do catálogo e envie a provedores apenas dados permitidos e necessários.
+
+## Especialidades adicionais
+
+- [Orçamento pessoal](personal-budget/SKILL.md) — Orçamento pessoal, metas e sustentabilidade de parcelas.
+- [Projeção de caixa](cash-forecast/SKILL.md) — Fluxo de caixa por vencimento, risco de ruptura e cenários.
+- [Preço e ponto de equilíbrio](pricing/SKILL.md) — Economia unitária, custos fixos, margem e volume necessário.
+- [Verificação regulatória](regulatory-check/SKILL.md) — Triagem de obrigações por município, UF, operação e vigência.
+- [Comparação de dívidas](debt-review/SKILL.md) — Parcelamentos, empréstimos, renegociação, custos e prazos.
+- [Cenários de decisão](scenario-review/SKILL.md) — Comparação de alternativas, sensibilidade, incerteza e critérios de veto.
