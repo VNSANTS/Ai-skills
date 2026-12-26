@@ -18,8 +18,8 @@ Se já abriu a memória nesta rodada, reutilize a referência sem reiniciar o fl
 - Decisão com riscos ou premissas divergentes → [revisão por especialistas](specialist-review/SKILL.md).
 - Relatório com valores ou percentuais → [auditoria numérica](numeric-audit/SKILL.md).
 
-- Solicitação com várias entregas ou dependências → [mapear o pedido](prompt-mapper/SKILL.md).
-- Várias fontes, guias ou normas → [localizar evidências](knowledge-map/SKILL.md).
+- Prompt complexo, entregas ou dependências → [mapear o pedido](prompt-mapper/SKILL.md).
+- Criar, atualizar ou navegar mapas de conhecimento, fontes ou normas → [localizar evidências](knowledge-map/SKILL.md).
 - Tarefas independentes ou modelos diferentes → [distribuir o trabalho](model-routing/SKILL.md).
 - Extrato ou lançamentos manuais → [conciliar movimentações](statement-review/SKILL.md).
 - Alternativas de compra, orçamento ou caixa → [comparar cenários](decision-review/SKILL.md).
