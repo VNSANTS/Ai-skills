@@ -11,6 +11,10 @@ Para trabalhar com o histórico no GitHub, abra primeiro [memória do projeto](p
 
 Se já abriu a memória nesta rodada, reutilize a referência sem reiniciar o fluxo. Consulte os [casos de teste](CASOS.md) para validar o pacote.
 
+## Uso dos guias compactos
+
+Consulte [guias.json](guias.json) pelo identificador do módulo. Use o campo `label` para seleção e `guide` para o método. Carregue o documento detalhado quando precisar verificar pré-requisitos, limites ou casos especiais. A seleção deve respeitar a conta, o projeto e as permissões da conversa. Em caso de dúvida sobre números, confira a fórmula por cálculo independente. Se a ferramenta necessária estiver indisponível, informe a limitação.
+
 ## Guia de seleção
 
 Aplique [julgamento independente](independent-judgment/SKILL.md) em toda recomendação, inclusive nas revisões de decisões pessoais.
