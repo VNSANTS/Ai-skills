@@ -74,3 +74,8 @@ Entregue conclusão, dados e datas, premissas, fontes, incertezas e próxima aç
 ## Finanças
 
 - [Capital de giro e tesouraria](working-capital/SKILL.md) — Por que falta capital de giro?
+
+## Planejamento
+
+- [Limites por categoria e centro de custo](budget-control/SKILL.md)
+- [Validação de previsões mensais](forecast-validation/SKILL.md)
