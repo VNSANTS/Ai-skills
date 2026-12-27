@@ -13,6 +13,8 @@ Se já abriu a memória nesta rodada, reutilize a referência sem reiniciar o fl
 
 ## Guia de seleção
 
+Aplique [julgamento independente](independent-judgment/SKILL.md) em toda recomendação, inclusive nas revisões de decisões pessoais.
+
 - Duas bases ou fechamento do período → [fechamento financeiro](financial-close/SKILL.md).
 - Procedimento recorrente que falta no índice → [criar uma skill](skill-design/SKILL.md).
 - Decisão com riscos ou premissas divergentes → [revisão por especialistas](specialist-review/SKILL.md).
