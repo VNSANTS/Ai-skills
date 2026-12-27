@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidro interativo · Laboratório</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 65% 30%,#103935,#051619 70%);color:#f3ffff;font:16px/1.5 system-ui,sans-serif}
+main{width:min(100%,840px);text-align:center;min-width:0}
+h1{margin:0;font-size:clamp(28px,5vw,44px);letter-spacing:-.045em}
+p{margin:8px 20px;color:#bbdbd5}
+#stage{position:relative;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab;margin-block:28px}
+#stage:active{cursor:grabbing}
+#wave{width:100%;display:block;height:180px;mask-image:linear-gradient(90deg,transparent,#000 18% 82%,transparent)}
+#lens{position:absolute;inset:0;margin:auto;width:132px;height:132px;border-radius:50%;border:1px solid #d2fff899;
+background:linear-gradient(145deg,#d9ffff40,#23caa61c 53%,#73ffdb36);box-shadow:inset 1px 2px 3px #fff9,inset -2px -2px 9px #54e5c475,0 9px 28px #01161452;pointer-events:none}
+#lens::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at var(--shine,28% 16%),#fff8,transparent 29%)}
+button{cursor:pointer;color:inherit;border:none;font:600 15px system-ui;background:transparent;position:relative;min-height:44px}
+button:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:24px}
+#switch{position:relative;display:grid;grid-template-columns:1fr 1fr;width:248px;padding:4px;margin:auto;border-radius:36px;box-shadow:inset 0 1px 2px #d4fff78c;background:#0018198c}
+#switch svg{position:absolute;inset:0;pointer-events:none}
+#pause{margin-top:18px;color:#9cefd9}
+@media(prefers-reduced-transparency:reduce),(forced-colors:active){
+ #lens{background:#19534c;backdrop-filter:none!important}
+ button[aria-pressed=true]{outline:2px solid currentColor;border-radius:24px}
+}
+</style>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<filter id="bend" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feImage width="100%" height="100%" preserveAspectRatio="none" result="field"/>
+<feDisplacementMap in="SourceGraphic" in2="field" xChannelSelector="R" yChannelSelector="G" scale="32"/>
+</filter>
+</defs></svg>
+<main>
+<h1>Vidro interativo</h1>
+<p>Arraste a onda e troque o modo da lente.</p>
+<div id="stage" aria-hidden="true">
+<svg id="wave" viewBox="0 0 1200 240" preserveAspectRatio="none">
+
+<g id="lines" fill="none" stroke="#64f5d0" stroke-width="1.35"></g>
+</svg>
+<div id="lens"></div>
+</div>
+<div id="switch" role="group" aria-label="Refração">
+<svg width="248" height="52" aria-hidden="true">
+<defs><linearGradient id="mint" x2="0" y2="1"><stop stop-color="#64ceac"/><stop offset=".3" stop-color="#176557"/><stop offset="1" stop-color="#115749"/></linearGradient></defs>
+<path id="drop" fill="url(#mint)" stroke="#a2ffe1"/>
+</svg>
+<button id="first" aria-pressed="true">Com lente</button>
+<button id="second" aria-pressed="false">Sem lente</button>
+</div>
+<button id="pause">Pausar onda</button>
+<p id="note" role="status"></p>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const stage=get('stage'), lines=get('lines'), lens=get('lens');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const opaque=matchMedia('(prefers-reduced-transparency: reduce), (forced-colors: active)');
+const period=930, speed=period/22000;
+const wrap=x=>((x%period)+period)%period;
+for(let j=0;j<9;j++){
+ const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+ const y=32+j*13,dy=154-j*19;
+ path.setAttribute('d','M '+(-2*period+j*14)+' '+y+(' c 185 0 280 '+dy+' 465 '+dy+' s 280 '+(-dy)+' 465 '+(-dy)).repeat(5));
+ path.setAttribute('opacity',.9-j*.06);lines.append(path)
+}
+// A escala de deslocamento é duas vezes a largura do bisel.
+function lensMap(){
+ const c=document.createElement('canvas');c.width=c.height=256;
+ const ctx=c.getContext('2d');if(!ctx)return false;
+ const map=ctx.createImageData(256,256);
+ for(let i=0;i<65536;i++){
+  const x=i%256-127.5,y=Math.floor(i/256)-127.5,d=Math.hypot(x,y);
+  const angle=Math.asin(Math.min(1,Math.max(0,(d-96)/32)));
+  const k=d?120*Math.tan(angle-Math.asin(Math.sin(angle)/1.46))/d:0;
+  map.data.set([128-k*x,128-k*y,128,255],4*i)
+ }
+ ctx.putImageData(map,0,0);
+ document.querySelector('feImage').setAttribute('href',c.toDataURL());
+ return CSS.supports('backdrop-filter','url(#bend)')
+}
+let available=false;
+try{available=lensMap()}catch{}
+let phase=225,drag=null,glide=null,last=0,frame=0,paused=reduced.matches;
+function render(){
+ lines.setAttribute('transform','translate('+phase+' 0)');
+}
+function tick(now){
+ frame=0;
+ if(paused||drag||document.hidden)return;
+ const dt=last?Math.min(65,now-last):0;last=now;
+ let delta=speed*dt;
+ if(glide){
+  const t=Math.min(1,(now-glide.start)/360);
+  delta+=(glide.v-speed)*120*((1-glide.t)**3-(1-t)**3);
+  glide.t=t;if(t===1)glide=null
+ }
+ phase=wrap(phase+delta);render();frame=requestAnimationFrame(tick)
+}
+function sync(){
+ cancelAnimationFrame(frame);last=0;
+ get('pause').textContent=paused?'Retomar onda':'Pausar onda';
+ if(!paused&&!drag&&!document.hidden)frame=requestAnimationFrame(tick)
+}
+get('pause').onclick=()=>{paused=!paused;glide=null;sync()};
+stage.onpointerdown=e=>{
+ if(drag||!e.isPrimary||e.button!==0)return;
+ stage.setPointerCapture(e.pointerId);
+ drag={id:e.pointerId,x:e.clientX,time:e.timeStamp,v:0};glide=null;sync()
+};
+stage.onpointermove=e=>{
+ if(!reduced.matches){
+  const r=lens.getBoundingClientRect();
+  const u=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));
+  lens.style.setProperty('--shine',(20+60*u)+'% 17%')
+ }
+ if(!drag||drag.id!==e.pointerId)return;
+ const dx=e.clientX-drag.x,k=1200/stage.clientWidth;
+ const v=dx/Math.max(1,e.timeStamp-drag.time);
+ drag.v=.35*drag.v+.65*k*Math.max(-.7,Math.min(.7,v));
+ phase=wrap(phase+dx*k);drag.x=e.clientX;drag.time=e.timeStamp;render()
+};
+function finish(e){
+ if(!drag||e.pointerId!==drag.id)return;
+ if(!paused&&!reduced.matches&&e.type==='pointerup'&&e.timeStamp-drag.time<90){
+  glide={v:drag.v,t:0,start:performance.now()}
+ }
+ drag=null;lens.style.removeProperty('--shine');sync()
+}
+for(const type of ['pointerup','pointercancel','lostpointercapture'])stage.addEventListener(type,finish);
+stage.onpointerleave=()=>lens.style.removeProperty('--shine');
+document.onvisibilitychange=()=>{glide=null;sync()};
+// Uma única curva fechada se alonga e volta a ser uma cápsula.
+let position=0,target=0,transition=0;
+function shape(p,dir,m){
+ const w=120,r=21,a=-Math.min(28*m,120*(dir>0?p:1-p));
+ const b=w+Math.min(9*m,120*(dir>0?1-p:p));
+ const tail=r*(1-.9*m),neck=r*(1-.97*m),shoulder=r+(w-2*r)*m;
+ get('drop').setAttribute('transform','translate('+(4+120*p+(dir<0?w:0))+' 26) scale('+dir+' 1)');
+ get('drop').setAttribute('d',`M ${a} 0 Q ${a} ${-tail} ${a+tail} ${-tail}
+ C ${a+tail+34*m} ${-neck} ${shoulder-32*m} -21 ${shoulder} -21 H ${b-r}
+ a21 21 0 0 1 0 42 H ${shoulder}
+ C ${shoulder-32*m} 21 ${a+tail+34*m} ${neck} ${a+tail} ${tail}
+ Q ${a} ${tail} ${a} 0 Z`)
+}
+function select(value,instant=false){
+ cancelAnimationFrame(transition);target=value;
+ get('first').setAttribute('aria-pressed',String(!value));get('second').setAttribute('aria-pressed',String(!!value));
+ lens.style.backdropFilter=value||!available?'none':'url(#bend) saturate(1.5)';
+ get('note').textContent=opaque.matches?'Transparência reduzida.':available?'':'Refração indisponível neste navegador.';
+ const start=position,dir=value>start?1:-1,time=performance.now();
+ if(instant||reduced.matches||opaque.matches||value===start){position=value;shape(value,1,0);return}
+ function step(now){
+  const t=Math.max(0,Math.min(1,(now-time)/750)),q=t*t*(3-2*t);
+  position=start+(value-start)*q;
+  if(t===1){shape(value,1,0);return}
+  shape(position,dir,Math.sin(q*Math.PI));transition=requestAnimationFrame(step)
+ }
+ transition=requestAnimationFrame(step)
+}
+get('first').onclick=()=>{if(target!==0)select(0)};
+get('second').onclick=()=>{if(target!==1)select(1)};
+reduced.onchange=()=>{paused=reduced.matches;glide=null;select(target,true);sync()};
+opaque.onchange=()=>select(target,true);
+render();sync();select(0,true);
+</script>
+</html>
