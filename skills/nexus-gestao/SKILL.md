@@ -38,3 +38,37 @@ Entregue conclusão, dados e datas, premissas, fontes, incertezas e próxima aç
 - [Verificação regulatória](regulatory-check/SKILL.md) — Triagem de obrigações por município, UF, operação e vigência.
 - [Comparação de dívidas](debt-review/SKILL.md) — Parcelamentos, empréstimos, renegociação, custos e prazos.
 - [Cenários de decisão](scenario-review/SKILL.md) — Comparação de alternativas, sensibilidade, incerteza e critérios de veto.
+
+## Estratégia
+
+- [Expansão e alocação de capital](expansion/SKILL.md) — Devo abrir outra unidade?
+- [Aquisição e parceria](acquisition/SKILL.md) — Vale uma aquisição?
+- [Sócios e governança](governance/SKILL.md) — Como resolver um impasse entre sócios?
+- [Revisão de resultados](review-outcome/SKILL.md) — A decisão deu certo?
+
+## Comercial
+
+- [Vendas e concentração de clientes](sales/SKILL.md) — Aceito um desconto para o maior cliente?
+- [Marketing e retenção](marketing/SKILL.md) — Aumento o orçamento de marketing?
+- [Crédito e cobrança](receivables/SKILL.md) — Como tratar inadimplência?
+
+## Operações
+
+- [Compras e fornecedores](procurement/SKILL.md) — Troco de fornecedor?
+- [Estoque e perdas](inventory/SKILL.md) — Quanto estoque devo repor?
+- [Capacidade e processos](capacity/SKILL.md) — Como eliminar o gargalo?
+
+## Pessoas
+
+- [Contratação e dimensionamento](workforce/SKILL.md) — Devo contratar mais alguém?
+- [Liderança e conflitos](leadership/SKILL.md) — Como tratar um problema de desempenho?
+
+## Risco
+
+- [Contratos e compromissos](contracts/SKILL.md) — Posso assinar o contrato?
+- [Crise e continuidade](continuity/SKILL.md) — Como reagir a uma crise?
+- [Segurança da informação e fraude](security/SKILL.md) — Recebi uma mudança de conta suspeita
+
+## Finanças
+
+- [Capital de giro e tesouraria](working-capital/SKILL.md) — Por que falta capital de giro?
