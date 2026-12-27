@@ -48,3 +48,24 @@ Normalize ponteiro e UV com a mesma origem. Misture branco e a cor de destaque c
 - Observe o tamanho da superfície, não o documento inteiro. Reutilize a textura quando apenas a luz mudar. Libere recursos de GPU, remova eventos, interrompa quadros e desconecte observadores ao desmontar.
 - Se a criação do contexto ou a compilação do shader falhar, remova só a camada de luz. Em perda de contexto, restaure os recursos ou mantenha a alternativa estática. Se o filtro SVG não funcionar, mantenha contraste com fundo translúcido mais opaco.
 - Confira origem, permissão de leitura e CSP antes de ler pixels. Para uma imagem que bloqueie leitura pelo canvas, use a arte original. Preserve a política de segurança do aplicativo.
+
+
+## 5. Turbulência orgânica opcional
+
+Use apenas quando a superfície precisar de pequenas irregularidades; preserve a refração geométrica. Em vez de substituir o mapa de normais por ruído, acrescente um segundo deslocamento ao resultado do primeiro. Nomeie a saída geométrica `beveled`. Um exemplo com parâmetros testados no Nexus:
+
+```xml
+<feTurbulence type="fractalNoise" baseFrequency=".012 .019"
+ numOctaves="2" seed="5" result="grain"/>
+<feGaussianBlur in="grain" stdDeviation="1.5" result="softGrain"/>
+<feDisplacementMap in="beveled" in2="softGrain"
+ xChannelSelector="R" yChannelSelector="G" scale="4"/>
+```
+
+- Use escala 2–5 como ponto de partida, não como valor universal. No Nexus, 4 no logo e no campo de mensagem, 2 no seletor e na senha. Ignore a camada em botões pequenos e painéis grandes quando não trouxer benefício visual.
+- Deixe o ruído e sua semente estáticos. A onda, o gesto e os reflexos já dão movimento à superfície. Não anime o ruído continuamente.
+- Preserve texto, ícones e controles fora do filtro, aplicando a cadeia ao plano de fundo. Compare escala zero e escala escolhida com fundo listrado e movimento pausado. Se o centro parecer água agitada, diminua a escala.
+- Cada etapa adicional pode aumentar o custo de composição. Em dispositivo lento, desative primeiro a turbulência, mantenha a geometria e depois reduza a qualidade de iluminação, se necessário. Respeite economia de dados e redução de transparência.
+- Declare a alternativa `-webkit-backdrop-filter: blur(12px) saturate(1.4)` e a declaração padrão de desfoque antes da versão com SVG. Alguns motores tratam a propriedade prefixada como um alias; confirme o valor computado e o resultado visual. A aceitação de `url(#id)` não garante suporte a todos os filtros.
+
+Validação em Chromium 158 com capturas de campo e logo em larguras de 390 e 1366 px, comparação visual e 134 testes de regressão do Nexus. O comportamento em Safari, Firefox e GPU móvel real ainda precisa de teste específico. Há relatos oficiais de limitações de SVG em [WebKit](https://bugs.webkit.org/show_bug.cgi?id=245510) e [Mozilla](https://bugzilla.mozilla.org/show_bug.cgi?id=2018607).
