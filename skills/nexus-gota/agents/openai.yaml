@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gota do Nexus Gestão"
+  short_description: "Seletor líquido com cauda em SVG e movimento reversível"
+  default_prompt: "Use $nexus-gota para aplicar o efeito de gota do Nexus Gestão ao seletor, preservando os controles e a navegação por teclado."
