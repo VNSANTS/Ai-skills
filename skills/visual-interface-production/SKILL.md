@@ -13,3 +13,7 @@ description: Design and refine distinctive accessible interfaces using design sy
 ## Recursos visuais adicionais
 
 [Haikei](https://haikei.app/) para SVG/PNG; [Anime.js](https://github.com/juliangarnier/anime), [Motion](https://github.com/motiondivision/motion) e [Kokonut UI](https://github.com/kokonut-labs/kokonutui) para interfaces compatíveis. [Open Design](https://github.com/nexu-io/open-design) para fluxos de design; [Spline](https://spline.design/) para 3D, sujeito a plano e desempenho. Evite bibliotecas redundantes; valide custo, licença, acessibilidade e compatibilidade.
+
+## Referências Apple e Figma
+
+Consulte [Apple + Figma](references/apple-figma.md) para selecionar os recursos pertinentes ao projeto, verificar os termos e aplicar os princípios das HIG. Priorize componentes comunitários independentes com licença compatível e identidade autoral Nexus; não confunda acesso gratuito com permissão irrestrita. Preserve os presets aprovados e valide a implementação na plataforma de destino.
