@@ -11,7 +11,7 @@ Identifique a superfície pedida e o que deve ficar imóvel. Preserve controles,
 
 | Pedido | Consulte | Critério de aceite |
 |---|---|---|
-| Vidro em campo, cartão ou marca | [Óptica](references/optica.md) | O fundo se curva dentro da máscara e o texto fica nítido. |
+| Vidro em campo, cartão ou marca, dispersão RGB e fusão de lentes SDF | [Óptica](references/optica.md) | O fundo se curva dentro da máscara e o texto fica nítido. |
 | Gota, menu lateral ou onda touch | [Movimento](references/movimento.md) | A ação responde imediatamente e pode ser interrompida ou invertida. |
 | Provar o efeito isoladamente | [Demonstração local](assets/demo.html) | Abra o HTML no navegador, pause a onda e alterne a lente. |
 | Corrigir falhas ou entregar | [Validação](references/validacao.md) | Compare estados, verifique acessibilidade e registre limites. |

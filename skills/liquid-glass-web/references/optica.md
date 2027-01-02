@@ -69,3 +69,26 @@ Use apenas quando a superfície precisar de pequenas irregularidades; preserve a
 - Declare a alternativa `-webkit-backdrop-filter: blur(12px) saturate(1.4)` e a declaração padrão de desfoque antes da versão com SVG. Alguns motores tratam a propriedade prefixada como um alias; confirme o valor computado e o resultado visual. A aceitação de `url(#id)` não garante suporte a todos os filtros.
 
 Validação em Chromium 158 com capturas de campo e logo em larguras de 390 e 1366 px, comparação visual e 134 testes de regressão do Nexus. O comportamento em Safari, Firefox e GPU móvel real ainda precisa de teste específico. Há relatos oficiais de limitações de SVG em [WebKit](https://bugs.webkit.org/show_bug.cgi?id=245510) e [Mozilla](https://bugzilla.mozilla.org/show_bug.cgi?id=2018607).
+
+## Lente de pressão e fusão de duas gotas
+
+Para seletores, consulte o componente local [nexus-gota](../../nexus-gota/SKILL.md) quando disponível. Em fundos estáticos conhecidos use a textura decorativa alinhada à trilha. Durante o deslocamento mantenha a cauda SVG e reserve a leitura dos pixels para o repouso. Para cenas animadas use a textura da própria cena em shader. Preserve a alternativa sem textura.
+
+Quando duas lentes precisarem se unir, calcule as distâncias assinadas antes de iluminar. Em GLSL, use coordenadas em pixels, negativas no interior. Para uma cápsula, b representa metade do tamanho.
+
+```glsl
+float glassDistance(vec2 p, vec2 b, float radius) {
+  float r = clamp(radius, 0., min(b.x,b.y));
+  vec2 q = abs(p)-b+r;
+  return length(max(q,0.))+min(max(q.x,q.y),0.)-r;
+}
+float glassUnion(float a, float b, float k) {
+  if (k <= 0.) return min(a,b);
+  float h = clamp(.5+.5*(b-a)/k,0.,1.);
+  return mix(b,a,h)-k*h*(1.-h);
+}
+```
+
+Comece com k de 6 px. Calcule a normal por diferenças centrais do campo unido a ±1 px em cada eixo. Divida o gradiente pelo maior entre seu comprimento e 0,0001. Aplique a máscara e o reflexo uma vez no contorno unido para evitar a costura no encontro. Confira as duas formas separadas, tangentes e sobrepostas.
+
+Para largura de borda e positiva, use u = clamp(1 + d/e, 0, 1) dentro da lente. Desloque a amostra para dentro pela normal com amplitude e × u² × (0,72 + 0,23 × pressão). Converta o deslocamento em UV dividindo pela resolução. Limite UV ao intervalo válido. Para dispersão sutil, multiplique apenas o deslocamento por 1,09 no vermelho, 1 no verde e 0,91 no azul. Se o custo subir, use uma amostra única. Zere a pressão em pointerup, pointercancel e perda de foco. Em movimento reduzido dispense a deformação. Mantenha rótulos fora do shader.
